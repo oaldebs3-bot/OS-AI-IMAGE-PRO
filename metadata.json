@@ -1,0 +1,5 @@
+{
+  "name": "OS AI IMAGE GENERATOR PRO",
+  "description": "A professional image generation application powered by AI. It supports both English and Arabic languages and allows users to download the generated images. Registration is simulated via email.",
+  "requestFramePermissions": []
+}
